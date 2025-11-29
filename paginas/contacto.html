@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Instituto Constance Billard</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACION -->
+    <nav class="barra_navegacion">
+        <div class="logo">
+            <img src="../imagenes/logo.png" alt="Logo Instituto">
+        </div> 
+        <ul class="menu">
+            <li><a href="index.html" class="elemento">Inicio</a></li>
+            <li><a href="centro.html" class="elemento">El Centro</a></li>
+            <li><a href="oferta_educativa.html" class="elemento">Oferta Educativa</a></li>
+            <li><a href="administracion.html" class="elemento">Administración</a></li> 
+            <li><a href="orientacion.html" class="elemento">Orientación</a></li> 
+            <li><a href="https://moodle.org/login/index.php" class="elemento">Aula Virtual</a></li> 
+            <li><a href="contacto.html" class="elemento">Contacto</a></li> 
+        </ul>
+    </nav>
+
+    <!-- info de contacto  -->
+    <main class="contenedor-principal">
+        
+        <h1 class="titulo-seccion">Contacto y Ubicación</h1>
+        <hr class="linea-separadora">
+
+        <section class="bloque-texto">
+            <p>
+                Estamos a su disposición para resolver cualquier duda sobre nuestro proyecto educativo, proceso de admisión o cualquier otra consulta administrativa.
+            </p>
+        </section>
+
+        <div class="contenedor-contacto-doble">
+            
+            <div class="columna-datos">
+                <h2>Información de Contacto</h2>
+                <div class="dato-contacto">
+                    <h3>📞 Teléfonos</h3>
+                    <p><strong>Secretaría:</strong> 955 123 456</p>
+                    <p><strong>Dirección:</strong> 955 723 446</p>
+                    <p><strong>Administración:</strong> 955 173 566</p>
+                </div>
+                
+                <div class="dato-contacto">
+                    <h3>✉️ Correo Electrónico</h3>
+                    <p><strong>General:</strong> <a href="mailto:info@constance.com">info@constance.com</a></p>
+                    <p><strong>Admisiones:</strong> <a href="mailto:admisiones@constance.com">admisiones@constance.com</a></p>
+                </div>
+
+                <div class="dato-contacto">
+                    <h3>📍 Dirección</h3>
+                    <p>Paseo del Conde de los Gaitanes, 110</p>
+                    <p>Urbanización La Moraleja</p>
+                    <p>28109, Alcobendas (Madrid)</p>
+                </div>
+
+                <div class="dato-contacto">
+                    <h3>⏰ Horario de Atención</h3>
+                    <p>Lunes a Viernes: 08:30 - 17:30</p>
+                </div>
+            </div>
+<!-- 
+            formulario  -->
+            <div class="columna-formulario" id="formulario">
+                <h2>Formulario de Contacto</h2>
+                <p style="margin-bottom: 20px; font-size: 0.9em; color: #666;">Rellene el siguiente formulario y nos pondremos en contacto con usted a la mayor brevedad.</p>
+                
+                <form action="mailto:info@constance.com" method="post" enctype="text/plain">
+                    
+                    <div class="grupo-input">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="asunto">Asunto</label>
+                        <select id="asunto" name="asunto">
+                            <option value="Información General">Información General</option>
+                            <option value="Admisiones">Admisiones y Matrícula</option>
+                            <option value="Secretaría">Secretaría Administrativa</option>
+                            <option value="Otro">Otro motivo</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+
+                    <div class="grupo-input">
+                        <label style="font-weight: normal; font-size: 0.85em;">
+                            <input type="checkbox" required> He leído y acepto la política de privacidad.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="boton-enviar">Enviar Consulta</button>
+
+                </form>
+            </div>
+
+        </div>
+
+        <!-- tarjeta con ubucacion -->
+        <section class="tarjeta-ubicacion" style="margin-top: 60px;">
+            <div class="mapa-contenedor">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    frameborder="0" 
+                    scrolling="no" 
+                    marginheight="0" 
+                    marginwidth="0" 
+                    src="https://maps.google.com/maps?q=Paseo+del+Conde+de+los+Gaitanes,+110,+Alcobendas&t=&z=15&ie=UTF8&iwloc=&output=embed">
+                </iframe>
+            </div>
+            <div class="info-direccion">
+                <h3>Cómo llegar</h3>
+                <div class="separador-dorado"></div>
+                <p>Nuestro campus se encuentra en una ubicación privilegiada en La Moraleja, accesible tanto en vehículo privado como en transporte público.</p>
+                <p style="margin-top: 10px; font-size: 0.9em;"></p>
+            </div>
+        </section>
+
+    </main>
+<!-- 
+    FOOTER -->
+    <footer>
+        <div class="contenedor-footer">
+            <div class="columna-footer logo-footer">
+                <img src="../imagenes/logo.png" alt="Logo Instituto" class="img-footer">
+            </div>
+            <div class="columna-footer">
+                <h4>Dirección</h4>
+                <p>Paseo del Conde de los Gaitanes, 110<br>La Moraleja, 28109 Madrid</p>
+                <p>955 123 456</p>
+                <p>info@constance.com</p> 
+            </div>
+            <div class="columna-footer">
+                <h4>Gestión</h4>
+                <ul class="lista-footer">
+                    <li><a href="matriculas.html">Matrículas</a></li> 
+                    <li><a href="becas.html">Becas</a></li> 
+                    <li><a href="titulos.html">Títulos</a></li> 
+                    <li><a href="https://moodle.org/login/index.php">Aula Virtual</a></li>
+                </ul>
+            </div>
+            <div class="columna-footer">
+                <h4>Información</h4>
+                <ul class="lista-footer">
+                    <li><a href="centro-ubicacion.html">Ubicación</a></li> 
+                    <li><a href="centro-historia.html">Historia</a></li> 
+                    <li><a href="contacto.html">Contacto</a></li> 
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Instituto Constance Billard. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

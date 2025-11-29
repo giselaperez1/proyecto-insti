@@ -1,0 +1,1047 @@
+/* =========================================
+   FUENTES PERSONALIZADAS
+   ========================================= */
+@font-face {
+    font-family: 'playfair display personalizada';
+    src: url('../fuentes/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf') format('truetype'); 
+    font-weight: normal; 
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'montserrat personalizada';
+    src: url('../fuentes/Montserrat/Montserrat-VariableFont_wght.ttf') format('truetype'); 
+    font-weight: normal; 
+    font-style: normal;
+}
+
+/* =========================================
+   CONFIGURACIÓN BÁSICA
+   ========================================= */
+* {
+    box-sizing: border-box; 
+}
+
+html, body {
+    margin: 0;
+    padding: 0;  
+    width: 100%; 
+    font-family: 'montserrat personalizada', sans-serif;
+    color: #010101;
+    line-height: 1.6;
+}
+
+/* =========================================
+   TIPOGRAFÍA Y ENLACES PARA TODAS LAS PAGINAS 
+   ========================================= */
+h1, h2, h3, h4, h5 {
+    font-family: 'playfair display personalizada', serif;
+    margin-top: 0;
+    color: #eee; 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+/* efecti al psar el raton */
+a:hover {
+    color: #aaa; 
+}
+
+/* =========================================
+   BARRA DE NAVEGACIÓN 
+   ========================================= */
+.barra_navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #0d2a4c; 
+}
+
+/* importo logo */
+.logo img {
+    max-height: 140px; 
+    width: 140px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    /* separacion entre los elementos */
+    gap: 25px;
+}
+
+.elemento {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #fdfbf5; 
+    font-weight: 500;
+}
+
+/* =========================================
+   PIE DE PÁGINA (FOOTER) (COMÚN)
+   ========================================= */
+footer {
+    background-color: #0d2a4c; /*color de fondo del footer */
+    color: #fff; /*color de texto del footer */
+    padding-top: 0; 
+    margin-top: 50px;
+}
+
+.contenedor-footer {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 40px 5%; 
+    justify-content: space-between; 
+    gap: 30px; 
+}
+
+/* Columna donde va el logo del footer */
+.columna-footer.logo-footer {
+    flex: 0 0 auto; 
+    margin-right: 20px;
+    margin-top: 60px; 
+}
+/* tamaños del logo del footer */
+.img-footer {
+    max-width: 140px; 
+    height: auto;
+    display: block;
+}
+
+.columna-footer {
+    min-width: 150px; 
+    margin-bottom: 20px;
+}
+
+.columna-footer h4 {
+    color: #eee;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.lista-footer {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-footer li {
+    margin-bottom: 10px;
+}
+
+.lista-footer a {
+    color: #ccc; 
+    text-decoration: none;
+    transition: color 0.3s;
+}
+/* efecto a pasar el raton */
+.lista-footer a:hover {
+    color: #fff; 
+}
+
+
+.iconos-redes {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px; /* margen iconos del footer  */
+}
+
+.icono-social img {
+    width: 24px;
+    height: 24px;
+    filter: invert(1); /* para qeu lso iconos salgan en blanco en el footer */
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.icono-social:hover img {
+    opacity: 1; 
+}
+
+/* Línea inferior del footer */
+.copyright {
+    border-top: 1px solid #2c4a6b;
+    padding: 20px;
+    text-align: center;
+    color: #888;
+    font-size: 0.8rem;
+    background-color: #0a223d; 
+}
+
+/* ==========================================================================
+ESTILOS  PÁGINA INICIO
+   ========================================================================== */
+   /* imagen pagina de incio  */
+.hero-image {
+    width: 100%;/* Ocupa todo el ancho de la pantalla */
+    height: auto; 
+    margin-top: 0; 
+    margin-bottom: 40px;/* Espacio inferior antes del contenido */
+    overflow: hidden; 
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto; 
+    object-fit: cover; 
+    object-position: center 20%; 
+    display: block;
+}
+
+/* Contenedor de la frase motivadora */
+.frase-motivadora {
+    max-width: 800px;/* Para que no sea demasiado ancha */
+    margin: 0 auto;
+    text-align: center; 
+    padding: 0 20px; /* Pequeño margen lateral */
+}
+
+/* Estilo del texto principal  */
+.cita-texto {
+    font-family: 'playfair display personalizada', serif;
+    font-size: 1.3rem;
+    color: #444;
+    margin: 0;
+    font-style: italic;
+}
+
+/* autor de la frase */
+.cita-texto strong {
+    display: block;
+    margin-top: 15px;
+    font-size: 1rem;
+    font-style: normal;
+    font-family: 'montserrat personalizada', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;/* Espaciado entre letras */
+}
+
+
+/* ==========================================================================
+ESTILOS ESPECÍFICOS DE LA PÁGINA "EL CENTRO"
+   ========================================================================== */
+/* Banner de la página Centro */
+.hero-image-centro {
+    width: 100%;
+    height: 550px; 
+    margin-top: 0; 
+    margin-bottom: 2px; /* Espacio mínimo debajo del banner */
+    overflow: hidden; 
+}
+
+
+.hero-image-centro img {
+    width: 100%;
+    height: 100%; /* La imagen ocupe tooo el contenedir  */
+    object-fit: cover; /* Se ajusta sin deformarse */
+    object-position: center center; 
+    display: block;
+}
+
+/* Contenedor del texto  */
+.texto-centro {
+    max-width: 900px;
+    margin: 0 auto; 
+    padding: 20px;
+    text-align: center; 
+}
+
+/* Estilo del texto del párrafo informativo */
+.descripcion-centro {
+    font-family: 'montserrat personalizada', sans-serif; 
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.8;
+}
+
+/*estilos tarjetas horizonatles de centro ================= */
+
+/* Contenedor principal de las tarjetas */
+.contenedor-tarjetas-centro {
+    max-width: 1100px; /* tamaño de las tarjetas  */
+    margin: 60px auto; /* Margen arriba/abajo y centrado horizontal */
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* Espacio entre una tarjeta y otra */
+}
+
+/* Estilo de cada tarjeta individual */
+.tarjeta-horizontal {
+    display: flex; /* Activa el diseño horizontal */
+    border: 1px solid #294270; /* Borde azul */
+    background-color: #fff;
+    overflow: hidden; /* Asegura que nada se salga de la tarjeta */
+    min-height: 350px; 
+}
+
+/* Contenedor de la imagen */
+.tarjeta-imagen-grande {
+    flex: 0 0 45%; /* Ocupa el 45% del ancho de la tarjeta*/
+    position: relative;
+}
+
+/* estilos de las iamgenes de las tarjetas */
+.tarjeta-imagen-grande img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* La imagen cubre todo el espacio*/
+    display: block;
+}
+
+/* Contenedor del contenido de la derecha */
+.tarjeta-contenido {
+    flex: 1; /* Ocupa el resto del espacio disponible */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+/* estilos d títulos de las tarjetas */
+.tarjeta-contenido h3 {
+    font-family: 'playfair display personalizada', serif;
+    font-size: 1.8rem;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* estilos de Texto de tarjetas */
+.tarjeta-contenido p {
+    font-family: 'montserrat personalizada', sans-serif;
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Botón "ver más" */
+.boton-ver-mas {
+    align-self: flex-end; /* Alínea el botón a la derecha */
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #294270; /* azul para el fondo botón y blanco para la letras  */
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+/* efecto al pasar raton */
+.boton-ver-mas:hover {
+    background-color: #4d6084; /* Color un poco más claro al pasar el ratón */
+    color: #fff;
+}
+
+
+/* =========================================PAGINA HISTORIA========================================= */
+
+.historia-simple {
+    max-width: 800px;    /* Ancho de lectura */
+    margin: 50px auto;    /* Centrado en la pantalla */
+    padding: 0 20px;   
+    text-align: left;      /* Texto alineado a la izquierda */
+}
+
+/*  estilos de títulos */
+.historia-simple .titulo-principal {
+    text-align: center;
+    color: #0d2a4c;        
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.historia-simple .subtitulo {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    margin-top: 0;
+}
+
+.historia-simple h2 {
+    color: #0d2a4c;
+    margin-top: 40px;
+    font-size: 1.8rem;
+}
+
+/* Línea decorativa dorada */
+.linea-dorada {
+    border: 0;
+    border-top: 2px solid #c5a059;
+    width: 100px;
+    margin: 20px auto 40px auto;
+}
+
+/* Párrafos */
+.historia-simple p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Imágenes */
+.historia-simple img {
+    width: 100%;           /* Que ocupe todo el ancho */
+    height: auto;
+    border-radius: 4px;    /* Bordes  redondeados */
+    margin: 30px 0;        /* Espacio arriba y abajo de la foto */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+/* Caja de conclusión final */
+.caja-final {
+    background-color: #ffffff; /* Fondo blanco */
+    padding: 30px;
+    margin-top: 40px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.caja-final h3 {
+    color: #0d2a4c;
+    font-size: 1.5rem;
+}
+/* --------PAGINA DE UBICACION------------------- */
+/* --- Estilo de la Tarjeta Completa --- */
+.tarjeta-ubicacion {
+    display: flex;             /* Pone los elementos lado a lado */
+    flex-wrap: wrap;          
+    background-color: white;
+    border: 1px solid #ddd;    /* Borde  */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra suave */
+    margin: 40px auto;         /* Centrado y separado del resto */
+    max-width: 1000px;         /* Ancho máximo de la tarjeta */
+}
+
+/* --- Lado del Mapa  */
+.mapa-contenedor {
+    flex: 1;               
+    min-width: 300px;          /* Ancho mínimo */
+    min-height: 400px;         /* Altura del mapa */
+    position: relative;        
+}
+
+/* estilos mapa  */
+.mapa-contenedor iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* --- Lado del Texto --- */
+.info-direccion {
+    flex: 1;                 
+    min-width: 300px;
+    padding: 40px;             
+    display: flex;
+    flex-direction: column;    /* Ordena el texto verticalmente */
+    justify-content: center;   /* Centra el texto verticalmente */
+    background-color: #fff;    /* Color de fondo del texto */
+}
+
+/* --- Tipografía y Detalles  --- */
+.info-direccion h3 {
+    font-family: 'Playfair Display', serif; 
+    font-size: 2em;
+    color: #0d2a4c;            /* Azul  */
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.separador-dorado {
+    width: 50px;
+    height: 3px;
+    background-color: #c5a059; /* Dorado */
+    margin-bottom: 20px;
+}
+
+.info-direccion p {
+    font-family: 'Lato', sans-serif;
+    color: #555;
+    line-height: 1.6;
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+.info-direccion .calle {
+    font-weight: bold;
+    color: #333;
+}
+
+.datos-extra {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.nota-seguridad {
+    font-size: 0.8em;
+    color: #888;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+
+/* 
+tarjetas OFERTAS EDUCATIVA  */
+/* --- ESTILOS INTERNOS DE LA TARJETA ESO --- */
+
+/* Ajuste del contenedor de texto  */
+.tarjeta-contenido {
+    padding: 30px;
+    display: flex;/* ordenar verticalmente */
+    flex-direction: column;/* Elementos uno debajo del otro */
+    justify-content: space-between;
+}
+
+/* Título principal de la tarjeta*/
+.tarjeta-contenido h3 {
+    font-family: 'Playfair Display', serif;
+    color: #0d2a4c;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee; /* Línedebajo del título */
+    padding-bottom: 10px;
+}
+
+/* Párrafo descriptivo de la etapa educativa */
+.descripcion-etapa {
+    font-family: 'Lato', sans-serif;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* --- Mini Títulos (Cursos / Asignaturas) --- */
+.mini-titulo {
+    font-family: 'Playfair Display', serif;
+    color: #0d2a4c; /* Color Dorado */
+    text-transform: uppercase;/* Títulos en mayúsculas */
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* El texto de los cursos (1º, 2º...) */
+.texto-cursos {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+/* --- Lista de Asignaturas (El Grid de 2 columnas) --- */
+.lista-asignaturas {
+    list-style: none; /* Quitamos las viñetas */
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* divide en dos columnas */
+    gap: 10px; /* Espacio entre elementos */
+}
+
+/* Estilo visual de cada asignatura en la lista */
+.lista-asignaturas li {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.95rem;
+    color: #444;
+    display: flex;
+    align-items: center;/* Alineación vertical del icono ytexto */
+}
+
+/* Añadimos un pequeño rombo azul antes de cada asignatura */
+.lista-asignaturas li::before {
+    content: "♦"; /* Símbolo de rombo */
+    color: #0d2a4c;
+    margin-right: 8px;
+    font-size: 0.8rem;
+}
+
+/* /* Contenedor del botón para ver más información */ */
+.contenedor-boton {
+    margin-top: 25px;
+    text-align: right; /* Botón a la derecha */
+}
+
+/* Botón ver mas */
+.boton-ver-mas {
+    background-color: #0d2a4c;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background 0.3s;/* Efecto suave al pasar el ratón */
+}
+
+/* Hover del botón: cambia a dorado */
+.boton-ver-mas:hover {
+    background-color: #c5a059; /* Cambio a dorado al pasar el ratón */
+}
+
+/* tarjetas de bachiller */
+/* Línea fina para separar bloques */
+.separador-sutil {
+    height: 1px;
+    background-color: #eee;
+    margin: 15px 0;
+    width: 100%;
+}
+
+/* Contenedor de las 4 modalidades  en dos columnas */
+.contenedor-tipos-bachillerato {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /*Columnas izquierda y derecha */
+    gap: 20px; /* Espacio entre columnas */
+    margin-top: 10px;
+}
+
+/* Títulos de cada modalidad de bachillerato */
+.titulo-modalidad {
+    font-family: 'Playfair Display', serif;
+    color: #0d2a4c; /* azul */
+    font-size: 1rem;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 4px;/* Separación del texto */
+}
+
+
+
+.lista-asignaturas.compacta {
+    display: flex;           /* flex vertical */
+    flex-direction: column;  /* Elementos en una sola columna *
+    gap: 8px;                /* Espacio entre asignaturas */
+    margin-top: 10px;
+}
+/* Elementos de la lista con alineación superior */
+.lista-asignaturas.compacta li {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    color: #555;
+    display: flex;
+    align-items: flex-start; 
+    line-height: 1.4; 
+}
+
+/* Ajuste del rombo */
+.lista-asignaturas.compacta li::before {
+    content: "♦";
+    color: #003366; /* Azul  */
+    margin-right: 8px;
+    font-size: 0.7rem;
+    margin-top: 4px; 
+    flex-shrink: 0;  /* Evita que el rombo se aplaste */
+}
+/* --- ESTILOS PARA ASIGNATURAS COMUNES --- */
+/* Bloque destacado para asignaturas comunes */
+.bloque-comunes {
+    background-color: #fcfcfc; /* Fondo  */
+    border: 1px solid #e0e0e0;
+    border-left: 4px solid #0d2a4c; /* Borde azul a la izquierda */
+    padding: 15px;
+    margin-bottom: 25px; 
+}
+
+/* Título de la sección de asignaturas comunes */
+.titulo-comunes {
+    font-family: 'Playfair Display', serif;
+    color: #333;
+    font-size: 1rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Lista horizontal */
+.lista-horizontal {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap; /* Permite que se ajusten según ancho */
+    gap: 20px; /* Espacio entre asignaturas */
+}
+
+.lista-horizontal li {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.95rem;
+    color: #333;
+    background-color: transparent; 
+    border: none;
+    border-radius: 0; 
+    /* AÑADIMOS UNA LÍNEA SUTIL DEBAJO */
+    border-bottom: 1px solid #e0e0e0;
+    padding: 5px 0; /* Espacio solo vertical */
+    display: flex;
+    align-items: center;
+}
+
+/* El check azul */
+.lista-horizontal li::before {
+    content: "✓";
+    color: #003366;
+    margin-right: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+
+
+/* PAGIANA ADMINISTRACION */
+
+/* Encabezado simple */
+.cabecera-simple {
+    text-align: center;
+    padding: 60px 20px 40px;
+    background-color: #f9f9f9; /* Fondo */
+}
+
+.cabecera-simple h1 {
+    font-family: 'Playfair Display', serif;
+    color: #003366;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Texto introductorio debajo del título */
+.intro-administracion {
+    font-family: 'Lato', sans-serif;
+    color: #555;
+    max-width: 800px;
+    margin: 20px auto 0;
+    line-height: 1.6;
+}
+
+/* Grid de tarjetas administrativas */
+.grid-administracion {
+    display: grid;
+    /* Crea columnas automáticas (mínimo 300px de ancho cada una) */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Diseño de la Tarjeta */
+.tarjeta-admin {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    padding: 40px 30px;
+    text-align: center;
+    transition: all 0.3s ease;/* Animación  */
+    border-radius: 4px;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Efecto hover al pasar el raton */
+.tarjeta-admin:hover {
+    border-color: #c5a059; /* Borde dorado al pasar el ratón */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    transform: translateY(-5px);/* Efecto flotante */
+}
+
+/* Icono redondo superior (emojis, íconos SVG, etc.) */
+.icono-admin {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    background-color: #f4f8fb;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    color: #003366;
+}
+
+/* Título dentro de la tarjeta */
+.tarjeta-admin h3 {
+    font-family: 'Playfair Display', serif;
+    color: #003366;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.tarjeta-admin p {
+    font-family: 'Lato', sans-serif;
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1; /* Esto hace que el botón siempre quede abajo del todo alineado */
+}
+
+/* Enlace */
+.enlace-tramite {
+    color: #c5a059; /* Dorado */
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Lato', sans-serif;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.enlace-tramite:hover {
+    border-bottom: 2px solid #c5a059;/* Se subraya en dorado */
+}
+
+
+/* PAGINA ADMINISTRACION-MATRICULAS */
+
+/* Contenedor general para centrar el contenido */
+.contenedor-principal {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background-color: white;
+}
+/* Título de la sección principal */
+.titulo-seccion {
+    color: #003366; /* Azul */
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Línea  bajo el título */
+.linea-separadora {
+    border: 0;
+    height: 2px;
+    background-color: #c5a059; /* Dorado */
+    width: 100px;
+    margin: 0 auto 40px auto;
+}
+
+/* Estilo de los bloques de texto */
+.seccion-matricula {
+    margin-bottom: 50px;
+}
+
+/* Subtítulos de cada bloque */
+.seccion-matricula h2 {
+    color: #003366;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* Listas simples para información general y fechas */
+.lista-simple, .lista-fechas {
+    line-height: 1.8;
+    color: #444;
+    margin-left: 20px; 
+}
+
+.lista-fechas li {
+    margin-bottom: 10px;
+}
+
+/* Tabla precios */
+.tabla-precios-simple {
+    width: 100%;
+    border-collapse: collapse; /* Quita espacios entre celdas */
+    margin-top: 20px;
+}
+
+/* Encabezado azul para destacar columnas */
+.tabla-precios-simple th {
+    background-color: #003366;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+/* Celdas */
+.tabla-precios-simple td {
+    border: 1px solid #ddd; /* Borde gris fino */
+    padding: 15px;
+    color: #333;
+}
+
+
+.tabla-precios-simple tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+/* --- ESTILOS PARA PAGINA ORIENTACIÓN --- */
+
+/* Contenedor de cada departamento foto y texto  */
+.item-departamento {
+    display: flex; /* Pone la foto al lado del texto */
+    align-items: center; /* Centra verticalmente */
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px; /* Separaciones */
+    background-color: #f9f9f9;
+}
+
+/* fotos profesores */
+.foto-responsable {
+    width: 250px;   
+    height: 350px; 
+    object-fit: cover;  
+    border-radius: 10px; /* Bordes redondeados */
+    border: 1px solid #ccc;
+    margin-right: 30px;
+    flex-shrink: 0; /* Impide que la imagen se comprima */
+}
+
+/* Información de profes */
+.item-departamento {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 25px;
+    background-color: #fcfcfc;
+    min-height: 250px; /* Asegura que la tarjeta sea alta */
+}
+
+
+/* Texto del profe */
+.info-responsable h3 {
+    margin: 0 0 5px 0;
+    color: #003366;
+    font-size: 1.1rem;
+}
+
+.info-responsable p {
+    margin: 2px 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* --- ESTILOS PÁGINA CONTACTO --- */
+
+/*  poner datos y formulario lado a lado */
+.contenedor-contacto-doble {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 40px;/* Espacio entre columnas */
+    margin-top: 30px;
+}
+
+/* Columna de Datos izquierda*/
+.columna-datos {
+    flex: 1; /* Ocupa espacio proporcional dentro del flex*/
+    min-width: 300px;
+    background-color: #f9f9f9;
+    padding: 30px;/* Espaciado interno */
+    border-radius: 4px;/* Bordes redondeados */
+    border: 1px solid #eee;
+}
+
+.columna-datos h2 {
+    color: #003366;
+    margin-top: 0; /* Elimina espacio superior por defecto */
+    border-bottom: 2px solid #c5a059;
+    padding-bottom: 10px;/* Espacio bajo el título */
+    display: inline-block;
+}
+
+/* bloque de información dentro de los datos */
+.dato-contacto {
+    margin-bottom: 25px;/* Separación entre bloques */
+}
+
+.dato-contacto h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 10px;/* Espacio bajo el subtítulo */
+}
+
+.dato-contacto p {
+    margin: 5px 0;/* Pequeña separación entre líneas */
+    color: #555;
+}
+
+.dato-contacto a {
+    color: #003366;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Columna de Formulario derecha*/
+.columna-formulario {
+    flex: 1.5; 
+    min-width: 300px;
+}
+
+.columna-formulario h2 {
+    color: #003366;
+    margin-top: 0;/* Quita el margen superior */
+}
+
+/* Etiquetas de los inputs */
+.grupo-input {
+    margin-bottom: 20px;
+}
+
+.grupo-input label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Estilo de los campos del formulario */
+.grupo-input input[type="text"],
+.grupo-input input[type="email"],
+.grupo-input select,
+.grupo-input textarea {
+    width: 100%;/*Ocupa el ancho completo del contenedor */
+    padding: 12px;/* Espaciado interno */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: 'Lato', sans-serif; 
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+/* Efecto en inputs o textarea */
+.grupo-input input:focus,
+.grupo-input textarea:focus {
+    border-color: #003366; /* Borde azul  */
+    outline: none;
+}
+
+/* Botón de enviar */
+.boton-enviar {
+    background-color: #003366;
+    color: white;
+    padding: 12px 30px;/* Altura y ancho del botón */
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;/* Letras en mayúsculas */
+    cursor: pointer;/* Cambia el cursor al pasar sobre él */
+    transition: background 0.3s;
+    border-radius: 4px;/* Bordes redondeados */
+}
+
+.boton-enviar:hover {
+    background-color: #c5a059; /* Dorado */
+}
